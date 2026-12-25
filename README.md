@@ -2,17 +2,17 @@
 
 **Research-only public exchange market data; zero orders, no portfolio writes.**
 
-Snapshots retained on branch: 8611
+Snapshots retained on branch: 8612
 First observation: 2026-11-26T00:01:35.159000+00:00
-Latest observation: 2026-12-25T23:31:36.470000+00:00
-5-minute slots captured: 8611 of 8635 expected (99.72% coverage); missing: 24
-Trigger sources: schedule=30, workflow_dispatch=8581
+Latest observation: 2026-12-25T23:36:29.631000+00:00
+5-minute slots captured: 8612 of 8636 expected (99.72% coverage); missing: 24
+Trigger sources: schedule=30, workflow_dispatch=8582
 
 | Symbol | Samples | On-time | Delayed | Candle history verified | Depth unavailable | Price-only candidates | Depth-gated candidates | Mean on-time spread (bps) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| BTCUSDT | 8611 | 8602 | 8 | 8610 | 0 | 1 | 0 | 0.6258 |
-| ETHUSDT | 8611 | 8603 | 8 | 8611 | 0 | 2 | 1 | 0.9731 |
-| SOLUSDT | 8611 | 8603 | 8 | 8611 | 0 | 2 | 2 | 2.1395 |
+| BTCUSDT | 8612 | 8603 | 8 | 8611 | 0 | 1 | 0 | 0.6257 |
+| ETHUSDT | 8612 | 8604 | 8 | 8612 | 0 | 2 | 1 | 0.973 |
+| SOLUSDT | 8612 | 8604 | 8 | 8612 | 0 | 2 | 2 | 2.1395 |
 
 Order-book metrics are sampled *only when GitHub runs*; resting depth can be spoofed or canceled and is not a guaranteed fill.
 The public last-200-trades REST endpoint is a partial recent sample, not historical tick coverage or verified continuous order flow.

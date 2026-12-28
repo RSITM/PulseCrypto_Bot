@@ -2,34 +2,34 @@
   "format_version": 1,
   "retention_days": 30,
   "first_observation": "2026-11-29T00:01:28.107000+00:00",
-  "last_observation": "2026-12-28T14:31:49.217000+00:00",
-  "samples": 8500,
+  "last_observation": "2026-12-28T14:36:38.856000+00:00",
+  "samples": 8501,
   "by_symbol": {
     "BTCUSDT": {
-      "observations": 8500,
-      "verified_candles": 8499,
-      "on_time": 8490,
-      "book_depth_pass": 8459,
+      "observations": 8501,
+      "verified_candles": 8500,
+      "on_time": 8491,
+      "book_depth_pass": 8460,
       "other_unavailable": 1,
       "delayed": 9,
       "price_candidates": 1,
-      "mean_on_time_spread_bps": 0.6417
+      "mean_on_time_spread_bps": 0.6419
     },
     "ETHUSDT": {
-      "observations": 8500,
-      "verified_candles": 8500,
-      "on_time": 8491,
-      "book_depth_pass": 8484,
+      "observations": 8501,
+      "verified_candles": 8501,
+      "on_time": 8492,
+      "book_depth_pass": 8485,
       "delayed": 9,
       "price_candidates": 2,
       "depth_gated_candidates": 1,
       "mean_on_time_spread_bps": 0.9886
     },
     "SOLUSDT": {
-      "observations": 8500,
-      "verified_candles": 8500,
-      "on_time": 8491,
-      "book_depth_pass": 8487,
+      "observations": 8501,
+      "verified_candles": 8501,
+      "on_time": 8492,
+      "book_depth_pass": 8488,
       "price_candidates": 2,
       "depth_gated_candidates": 2,
       "delayed": 9,
@@ -37,13 +37,13 @@
     }
   },
   "observation_coverage": {
-    "expected_five_minute_slots": 8527,
-    "observed_five_minute_slots": 8500,
+    "expected_five_minute_slots": 8528,
+    "observed_five_minute_slots": 8501,
     "missing_five_minute_slots": 27,
     "observed_pct": 99.68
   },
   "trigger_sources": {
-    "workflow_dispatch": 8471,
+    "workflow_dispatch": 8472,
     "schedule": 29
   },
   "note": "No trading; public Binance.US forward observations only"
